@@ -6,9 +6,9 @@ export const SITE = {
   checkCurrency: "TWD",
   /** Payment (Paddle) is not wired yet; the buy button stays disabled until it is. */
   paymentOpen: false,
-  /** Operator shown on legal pages. TODO(owner): fill in before launch. */
-  operatorName: "",
-  contactEmail: "",
+  /** Operator shown on legal pages, given by the owner on 2026-12-20. */
+  operatorName: "梁敏夫",
+  contactEmail: "mok2k0101@gmail.com",
   /** Free public beta: shows a banner on every page. */
   beta: true,
   /** Legal pages are drafts until the owner (or a lawyer) has reviewed them. */

@@ -25,6 +25,6 @@ npm run build    # 輸出 dist/，可部署到 Azure Static Web Apps
 
 ## 上線前待辦
 
-- `src/site.ts`：填入經營者法定姓名與聯絡信箱；條款、隱私、退款頁目前是草稿（`legalDraft`）。
+- 條款、隱私、退款頁目前是草稿（`src/site.ts` 的 `legalDraft`），需本人或律師確認後改為 false。
 - 付款（Paddle）尚未串接，購買按鈕停用（`paymentOpen`）。
 - 欄位與產品名稱依 Microsoft 文件撰寫，尚未以真實匯出檔驗證（`src/lib/config.ts`）。
