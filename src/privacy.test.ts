@@ -11,10 +11,22 @@ const files = (dir: string): string[] =>
     return statSync(p).isDirectory() ? files(p) : /\.tsx?$/.test(f) && !/\.test\.tsx?$/.test(f) ? [p] : [];
   });
 
+const src = files(fileURLToPath(new URL(".", import.meta.url)));
+
 describe("no network calls", () => {
-  it("source uses no fetch, XHR, WebSocket, beacon or storage", () => {
-    const banned = /\b(fetch|XMLHttpRequest|WebSocket|EventSource|sendBeacon|localStorage|sessionStorage|indexedDB)\b/;
-    const hits = files(fileURLToPath(new URL(".", import.meta.url))).filter((f) => banned.test(readFileSync(f, "utf-8")));
-    expect(hits).toEqual([]);
+  it("source uses no fetch, XHR, WebSocket or beacon", () => {
+    const banned = /\b(fetch|XMLHttpRequest|WebSocket|EventSource|sendBeacon)\b/;
+    expect(src.filter((f) => banned.test(readFileSync(f, "utf-8")))).toEqual([]);
+  });
+
+  it("only locale.ts touches browser storage, and only for the language choice", () => {
+    const storage = /\b(localStorage|sessionStorage|indexedDB)\b/;
+    expect(src.filter((f) => storage.test(readFileSync(f, "utf-8"))).map((f) => f.split(/[\\/]/).pop())).toEqual(["locale.ts"]);
+    const locale = readFileSync(src.find((f) => f.endsWith("locale.ts"))!, "utf-8");
+    expect(locale).not.toMatch(/sessionStorage|indexedDB/);
+    expect([...locale.matchAll(/localStorage\.(\w+)\(([^,)]*)/g)].map((m) => [m[1], m[2]])).toEqual([
+      ["getItem", "STORAGE_KEY"],
+      ["setItem", "STORAGE_KEY"],
+    ]);
   });
 });

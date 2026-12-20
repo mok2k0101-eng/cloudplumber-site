@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { useTranslation } from "react-i18next";
-import { LAUNCHED, writeCookie, type Locale } from "./locale";
+import { LAUNCHED, writeSaved, type Locale } from "./locale";
 import CheckPage from "./CheckPage";
 import { applyLocale } from "./i18n";
 import { Link } from "./Link";
@@ -18,7 +18,7 @@ export default function App({ initialLocale }: { initialLocale: Locale }) {
 
   function changeLocale(l: Locale) {
     setLocale(l);
-    writeCookie(l);
+    writeSaved(l);
     applyLocale(l);
   }
 

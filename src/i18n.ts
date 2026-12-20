@@ -13,9 +13,13 @@ for (const [path, data] of Object.entries(files)) {
   if (m) resources[m[1]] = { checkup: data };
 }
 
-export function initI18n(locale: Locale) {
+function syncDocument(locale: Locale) {
   document.documentElement.lang = locale;
-  return i18n.use(initReactI18next).init({
+  document.title = i18n.getFixedT(locale, "checkup")("app.title");
+}
+
+export async function initI18n(locale: Locale) {
+  await i18n.use(initReactI18next).init({
     resources,
     lng: locale,
     fallbackLng: "en",
@@ -25,9 +29,10 @@ export function initI18n(locale: Locale) {
     interpolation: { escapeValue: false },
     returnNull: false,
   });
+  syncDocument(locale);
 }
 
-export function applyLocale(locale: Locale) {
-  document.documentElement.lang = locale;
-  return i18n.changeLanguage(locale);
+export async function applyLocale(locale: Locale) {
+  await i18n.changeLanguage(locale);
+  syncDocument(locale);
 }

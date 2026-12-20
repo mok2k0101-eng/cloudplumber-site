@@ -1,6 +1,6 @@
 {
   "app": {
-    "title": "CloudPlumber M365 licence check",
+    "title": "CloudPlumber | Microsoft 365 licence waste check",
     "tagline": "Upload your Microsoft 365 exports and see how much you spend on unused licences each month.",
     "language": "Language",
     "brand": "CloudPlumber"
@@ -287,8 +287,8 @@
         "body": "The site is hosted on GitHub Pages. GitHub says that visitors' IP addresses are logged and stored for security purposes. We use no analytics or advertising trackers."
       },
       "s4": {
-        "title": "4. Cookies",
-        "body": "We use one cookie (cp_locale) to remember your language choice for one year. It is not used for tracking."
+        "title": "4. Browser storage",
+        "body": "We keep one item in your browser's storage (cp_locale) to remember the language you picked. It is never sent to us and is not used for tracking. Clearing the site data in your browser removes it."
       },
       "s5": {
         "title": "5. Data collected at checkout",
