@@ -20,8 +20,12 @@
 npm install
 npm run dev      # http://localhost:5174 ，加 ?sample=1 看範例報告
 npm test
-npm run build    # 輸出 dist/，可部署到 Azure Static Web Apps
+npm run build    # 輸出 dist/
 ```
+
+## 部署
+
+推到 main 後，`.github/workflows/pages.yml` 會測試、建置並發布到 GitHub Pages（子路徑由 `SITE_BASE` 設定）。
 
 ## 上線前待辦
 
