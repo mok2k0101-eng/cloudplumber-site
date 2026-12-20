@@ -1,0 +1,337 @@
+{
+  "app": {
+    "title": "CloudPlumber M365 licence check",
+    "tagline": "Upload your Microsoft 365 exports and see how much you spend on unused licences each month.",
+    "language": "Language",
+    "brand": "CloudPlumber"
+  },
+  "trust": {
+    "title": "Your data never leaves this computer",
+    "body": "Everything is analysed in your browser. The site has no back end and the page is not allowed to connect anywhere. You can open the page, unplug from the internet, then upload."
+  },
+  "export": {
+    "title": "1. Export from the Microsoft 365 admin center",
+    "usage": {
+      "name": "Active users report (required)",
+      "how": "Reports › Usage › Microsoft 365 › Active users, choose 180 days, then select Export on the user details table."
+    },
+    "directory": {
+      "name": "User list (optional: finds blocked accounts that still hold licences)",
+      "how": "Users › Active users › Export users."
+    },
+    "apps": {
+      "name": "Microsoft 365 Apps usage (optional: finds people who may not need their plan)",
+      "how": "Reports › Usage › Microsoft 365 Apps, choose 180 days, then select Export on the user details table."
+    },
+    "concealed": "Usage reports hide user names by default. To see per-user detail, turn off the option that conceals user names under Settings › Org settings › Reports, then export."
+  },
+  "upload": {
+    "title": "2. Upload the exports",
+    "hint": "You can pick several CSV files at once.",
+    "usage": "Read: Active users report ({{count}} users)",
+    "directory": "Read: user list ({{count}} users)",
+    "apps": "Read: Microsoft 365 Apps usage ({{count}} users)",
+    "unknown": "Couldn't recognise {{name}}. Check that it is one of the exports listed above.",
+    "needUsage": "Upload at least the Active users report."
+  },
+  "products": {
+    "title": "3. Enter quantities and monthly prices",
+    "hint": "Use your bill or reseller quote: the monthly price of one licence. Products without a price are left out of the totals; without a quantity, every licence counts as assigned.",
+    "product": "Product",
+    "assigned": "Assigned",
+    "qty": "Purchased",
+    "price": "Monthly price (TWD)"
+  },
+  "result": {
+    "title": "4. Results",
+    "monthly": "You can save each month",
+    "yearly": "{{amount}} a year",
+    "pendingHold": "Another {{amount}} a month needs a mailbox hold check first.",
+    "suspected": "{{count}} item(s) may be on a higher plan than needed. Check first; not in the totals.",
+    "none": "No savings found.",
+    "unpriced": "No price entered for these products, so they are not in the totals: {{list}}",
+    "concealed": "This report hides user names. Totals are correct, but per-user detail will only show codes.",
+    "items": "{{count}} item(s)",
+    "perMonth": "{{amount}} / month"
+  },
+  "rule": {
+    "unassigned": {
+      "name": "Bought but not assigned",
+      "why": "Spare licences you can reduce at renewal."
+    },
+    "disabled": {
+      "name": "Blocked account still licensed",
+      "why": "The account is disabled, so the licence can be reclaimed."
+    },
+    "duplicate": {
+      "name": "Duplicate licence",
+      "why": "The plan already includes a mailbox, plus a separate Exchange plan."
+    },
+    "inactive": {
+      "name": "Not used for over {{days}} days",
+      "why": "No activity in any service. Check whether the person left or no longer needs it."
+    },
+    "overTier": {
+      "name": "Possibly over-licensed",
+      "why": "The plan includes desktop Office, but it isn't used on Windows or Mac."
+    },
+    "neverUsed": {
+      "name": "Licensed but never used",
+      "why": "Licensed for over {{days}} days with no activity in any service."
+    }
+  },
+  "hold": {
+    "title": "Why do some amounts need checking first?",
+    "body": "Your tenant has plans that support litigation hold or archiving (such as Business Premium, E3 or E5). Removing the licence of a mailbox on hold can break legal or company rules, so these items are left out of the savings until your IT staff confirm in the Exchange admin center that the mailbox is not on hold."
+  },
+  "paid": {
+    "title": "Full report (one-time check)",
+    "detail": "Item-by-item detail",
+    "boss": "One-page owner summary",
+    "upgradeTitle": "Unlock the full report",
+    "upgradeBody": "A one-time check shows each user and product, what to do first, the risks, and a one-page summary you can forward to your IT provider.",
+    "notOpen": "Payment isn't open yet.",
+    "close": "Close"
+  },
+  "detail": {
+    "user": "User",
+    "rule": "Item",
+    "products": "Products",
+    "monthly": "Monthly",
+    "note": "Note",
+    "keep": "Don't touch",
+    "hold": "Check hold status first",
+    "neverActive": "Never used",
+    "days": "Unused for {{days}} days",
+    "suggest": "Consider: {{plan}}",
+    "count": "{{count}} spare"
+  },
+  "boss": {
+    "title": "Microsoft 365 licence check summary",
+    "headline": "Save {{monthly}} a month, {{yearly}} a year.",
+    "intro": "Ask your IT staff or provider to work through these in order:",
+    "unassigned": "Reduce {{count}} unassigned licence(s) at renewal: {{amount}} a month. No risk.",
+    "disabled": "Reclaim licences from {{count}} disabled account(s): {{amount}} a month. Low risk.",
+    "duplicate": "Remove duplicate Exchange licences from {{count}} user(s): {{amount}} a month. Low risk; mailboxes are not affected.",
+    "inactive": "Confirm whether {{count}} long-unused user(s) left or no longer need a licence, then reclaim it: {{amount}} a month. Back up any data you need to keep first.",
+    "hold": "{{count}} of these need a check that the mailbox is not on litigation hold: {{amount}} a month.",
+    "overTier": "{{count}} user(s) could move to a lower plan. Check with each person whether they need desktop Office.",
+    "print": "Print or save as PDF",
+    "footer": "Generated by CloudPlumber in your browser. Amounts are estimates from the prices you entered; your bill is the final word.",
+    "neverUsed": "Check whether {{count}} never-used account(s) still need a licence, then reclaim it: {{amount}} a month."
+  },
+  "footer": "This tool only gives advice and never changes any of your settings.",
+  "nav": {
+    "check": "Start a check",
+    "pricing": "Pricing",
+    "terms": "Terms",
+    "privacy": "Privacy",
+    "refund": "Refunds"
+  },
+  "footer2": "CloudPlumber is not affiliated with Microsoft. Microsoft 365 is a trademark of Microsoft.",
+  "sample": {
+    "banner": "Sample data, not a real customer. Prices are illustrative, not Microsoft list prices."
+  },
+  "home": {
+    "hero": {
+      "title": "How much does your company leak on Microsoft 365 each month?",
+      "sub": "Upload the admin center exports and see what you pay for unused, leftover and duplicate licences.",
+      "cta": "Start a free check",
+      "sample": "See a sample report",
+      "noCard": "No sign-up, no install, no credit card."
+    },
+    "pains": {
+      "title": "Where licence money leaks",
+      "leavers": {
+        "title": "Leavers still licensed",
+        "body": "The account is disabled but the licence was never reclaimed, so you keep paying."
+      },
+      "spare": {
+        "title": "Bought but unused",
+        "body": "Spare licences from the last renewal, or people who haven't signed in for months."
+      },
+      "duplicate": {
+        "title": "Paying twice",
+        "body": "A plan that already includes a mailbox, plus a separate Exchange plan."
+      }
+    },
+    "steps": {
+      "title": "Three steps",
+      "export": {
+        "title": "1. Export",
+        "body": "Export the user reports (CSV) from the Microsoft 365 admin center."
+      },
+      "drop": {
+        "title": "2. Drop them in",
+        "body": "Pick the files and enter how many you bought and the monthly price."
+      },
+      "see": {
+        "title": "3. See the result",
+        "body": "See what you can save each month and year, and where the waste is."
+      }
+    },
+    "trust": {
+      "title": "Why it's safe",
+      "local": "Files are analysed only in your browser and never uploaded. The page is not allowed to connect anywhere, so you can even use it offline.",
+      "noAccount": "No account, and no permission to read your Microsoft 365.",
+      "readOnly": "It reads only the reports you export, never your tenant.",
+      "noChange": "It only gives advice and cannot change any of your settings."
+    },
+    "faq": {
+      "title": "Questions",
+      "change": {
+        "q": "Will it change anything in my tenant?",
+        "a": "No. CloudPlumber only reads the report files you upload and has no access to your tenant."
+      },
+      "where": {
+        "q": "Where is my data stored?",
+        "a": "Nowhere. It is analysed in your browser's memory and gone when you close the tab. Our server never sees it."
+      },
+      "role": {
+        "q": "Who can export these reports?",
+        "a": "Anyone who can view reports in the Microsoft 365 admin center, such as a Global Administrator, Global Reader or Reports Reader. If that isn't you, your IT provider can export them for you."
+      },
+      "names": {
+        "q": "Why can't I see user names?",
+        "a": "Microsoft's usage reports hide names by default. Totals still work; for per-user detail, turn off name concealment under Settings › Org settings › Reports and export again."
+      },
+      "azure": {
+        "q": "Does it check Azure?",
+        "a": "Not yet. It checks Microsoft 365 licences only."
+      },
+      "invoice": {
+        "q": "Can I get an invoice?",
+        "a": "Payments are handled by Paddle, the legal seller, which issues the receipt or invoice and lets you add your company name and tax ID. Check with your accountant how to book it."
+      },
+      "price": {
+        "q": "Why do I enter the prices?",
+        "a": "Every company pays Microsoft or its reseller a different price. Using the prices on your bill makes the totals accurate."
+      }
+    }
+  },
+  "pricing": {
+    "title": "Pricing",
+    "free": {
+      "name": "Free"
+    },
+    "check": {
+      "name": "One-time check",
+      "unit": "For companies of up to 50 people. Paid once per check, never renews.",
+      "buy": "Buy a one-time check"
+    },
+    "feature": {
+      "total": "Monthly and yearly savings",
+      "categories": "Waste by category",
+      "local": "Analysed only in your browser",
+      "detail": "Item-by-item detail: which user, which product",
+      "order": "What to do first, and the risks",
+      "boss": "One-page owner summary (save as PDF)"
+    },
+    "note": "Paddle works out any tax due for your location at checkout.",
+    "invoice": "Payment is handled by Paddle (Merchant of Record), which issues the receipt. We never see your card number."
+  },
+  "legal": {
+    "draft": "Draft: this page has not been reviewed by a lawyer and will be revised before launch.",
+    "updated": "Last updated: {{updated}}",
+    "terms": {
+      "title": "Terms of service",
+      "s1": {
+        "title": "1. Operator",
+        "body": "CloudPlumber is run by {{operator}} as an individual. Contact: {{email}}."
+      },
+      "s2": {
+        "title": "2. The service",
+        "body": "CloudPlumber estimates licence waste from the Microsoft 365 exports you upload and the quantities and prices you enter, and gives advice. The analysis runs in your browser. The service only gives advice and cannot change any of your settings."
+      },
+      "s3": {
+        "title": "3. Estimates",
+        "body": "Amounts are estimates based on what you enter; your bill is the final word. Check items marked as possible or needing confirmation before acting. Before removing a licence, check whether the mailbox is on hold and back up any data you need to keep."
+      },
+      "s4": {
+        "title": "4. Your responsibilities",
+        "body": "You must have the right to use the data you upload and follow your company's rules. Any change you make based on the report is your own decision and done by you or people you appoint."
+      },
+      "s5": {
+        "title": "5. Payment",
+        "body": "Paid plans are sold through Paddle, the legal seller (Merchant of Record) for the transaction; Paddle's buyer terms also apply. The price shown at checkout applies."
+      },
+      "s6": {
+        "title": "6. Refunds",
+        "body": "Refunds follow our refund policy."
+      },
+      "s7": {
+        "title": "7. Limitation of liability",
+        "body": "To the extent the law allows, our liability to you is limited to what you paid us in the previous 12 months, and we are not liable for indirect or consequential losses."
+      },
+      "s8": {
+        "title": "8. Governing law",
+        "body": "These terms are governed by the laws of Taiwan (R.O.C.), with the Taiwan Taipei District Court as the court of first instance."
+      },
+      "s9": {
+        "title": "9. Changes",
+        "body": "If these terms change, we will update this page and its date. Continuing to use the service means you accept the updated terms."
+      }
+    },
+    "privacy": {
+      "title": "Privacy policy",
+      "s1": {
+        "title": "1. Operator",
+        "body": "CloudPlumber is run by {{operator}} as an individual, who is the data controller for this policy. Contact: {{email}}."
+      },
+      "s2": {
+        "title": "2. The CSV files you upload (analysed only in your browser)",
+        "body": "The exports you pick are read and analysed only in your browser and are never sent to us or anyone else. The page is not allowed to connect anywhere, and the data is cleared from memory when you close the tab. We cannot see the files."
+      },
+      "s3": {
+        "title": "3. Data collected when you browse the site",
+        "body": "The site is hosted on Microsoft Azure. The host may log connection details (such as IP address and time) under its own policies to run and secure the service. We use no analytics or advertising trackers."
+      },
+      "s4": {
+        "title": "4. Cookies",
+        "body": "We use one cookie (cp_locale) to remember your language choice for one year. It is not used for tracking."
+      },
+      "s5": {
+        "title": "5. Data collected at checkout",
+        "body": "Payments are handled by Paddle. Your card number goes only to Paddle; we never see it. Paddle shares the details we need for the transaction (such as email, country, transaction ID and amount), which we use only to provide the service, support you and keep tax records as the law requires."
+      },
+      "s6": {
+        "title": "6. Sharing",
+        "body": "Apart from Paddle and the site host above, we do not share your personal data with anyone unless the law requires it."
+      },
+      "s7": {
+        "title": "7. Your rights",
+        "body": "Under Taiwan's Personal Data Protection Act you can ask to see, copy, add to, correct, stop using or delete your personal data. Email {{email}}."
+      },
+      "s8": {
+        "title": "8. Changes",
+        "body": "If this policy changes, we will update this page and its date."
+      }
+    },
+    "refund": {
+      "title": "Refund policy",
+      "s1": {
+        "title": "1. One-time check",
+        "body": "A one-time check unlocks the full report straight after payment; it is digital content delivered immediately."
+      },
+      "s2": {
+        "title": "2. When we refund",
+        "body": "If an error on our side means you cannot get the full report after paying, we refund you in full."
+      },
+      "s3": {
+        "title": "3. How to ask",
+        "body": "Email {{email}} within 14 days of payment with the order number from your Paddle receipt and what went wrong."
+      },
+      "s4": {
+        "title": "4. How refunds are paid",
+        "body": "Paddle returns the money to your original payment method; how long it takes depends on your card issuer."
+      },
+      "s5": {
+        "title": "5. Paddle buyer terms",
+        "body": "Where Paddle's buyer terms give you better refund rights, Paddle's terms apply."
+      }
+    },
+    "tbdName": "[To be filled in: operator's legal name]",
+    "tbdEmail": "[To be filled in: contact email]"
+  },
+  "beta": "Beta: free to use for now, and results are for reference only. Please tell us if a file can't be read or a result looks wrong."
+}
