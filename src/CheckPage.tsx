@@ -179,7 +179,7 @@ function Results({
             <strong>{t(`rule.${r}.name`, { days: PARAMS.inactiveDays })}</strong>
             <span>{t("result.items", { count: by[r].count })}</span>
             {r !== "overTier" && <span>{t("result.perMonth", { amount: fmt(by[r].monthly) })}</span>}
-            <div className="muted">{t(`rule.${r}.why`)}</div>
+            <div className="muted">{t(`rule.${r}.why`, { days: PARAMS.inactiveDays })}</div>
           </li>
         ))}
       </ul>
