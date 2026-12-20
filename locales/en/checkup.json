@@ -253,7 +253,7 @@
       },
       "s5": {
         "title": "5. Payment",
-        "body": "Paid plans are sold through Paddle, the legal seller (Merchant of Record) for the transaction; Paddle's buyer terms also apply. The price shown at checkout applies."
+        "body": "Our order process is conducted by our online reseller Paddle.com. Paddle.com is the Merchant of Record for all our orders: it takes payment, issues the receipt and handles the related taxes. Paddle's buyer terms also apply. The price shown at checkout applies."
       },
       "s6": {
         "title": "6. Refunds",
@@ -284,7 +284,7 @@
       },
       "s3": {
         "title": "3. Data collected when you browse the site",
-        "body": "The site is hosted on Microsoft Azure. The host may log connection details (such as IP address and time) under its own policies to run and secure the service. We use no analytics or advertising trackers."
+        "body": "The site is hosted on GitHub Pages. GitHub says that visitors' IP addresses are logged and stored for security purposes. We use no analytics or advertising trackers."
       },
       "s4": {
         "title": "4. Cookies",
@@ -314,12 +314,12 @@
         "body": "A one-time check unlocks the full report straight after payment; it is digital content delivered immediately."
       },
       "s2": {
-        "title": "2. When we refund",
-        "body": "If an error on our side means you cannot get the full report after paying, we refund you in full."
+        "title": "2. No-questions-asked refund within 14 days",
+        "body": "Within 14 days of payment you can ask for a full refund for any reason."
       },
       "s3": {
         "title": "3. How to ask",
-        "body": "Email {{email}} within 14 days of payment with the order number from your Paddle receipt and what went wrong."
+        "body": "Look up your order at paddle.net with the details on your receipt and request a refund there, or email {{email}} with the order number from your Paddle receipt."
       },
       "s4": {
         "title": "4. How refunds are paid",
@@ -333,5 +333,6 @@
     "tbdName": "[To be filled in: operator's legal name]",
     "tbdEmail": "[To be filled in: contact email]"
   },
-  "beta": "Beta: free to use for now, and results are for reference only. Please tell us if a file can't be read or a result looks wrong."
+  "beta": "Beta: free to use for now, and results are for reference only. Please tell us if a file can't be read or a result looks wrong.",
+  "contact": "Contact: "
 }

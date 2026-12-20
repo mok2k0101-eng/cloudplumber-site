@@ -60,6 +60,10 @@ export default function App({ initialLocale }: { initialLocale: Locale }) {
           <Link to="/privacy">{t("nav.privacy")}</Link>
           <Link to="/refund">{t("nav.refund")}</Link>
         </nav>
+        <p>
+          {t("contact")}
+          <a href={`mailto:${SITE.contactEmail}`}>{SITE.contactEmail}</a>
+        </p>
         <p>{t("footer")}</p>
         <p>{t("footer2")}</p>
       </footer>
